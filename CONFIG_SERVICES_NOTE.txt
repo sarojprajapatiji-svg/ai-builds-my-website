@@ -1,0 +1,7 @@
+Add this entry inside the array returned by config/services.php:
+
+// Merge this entry into the returned array in config/services.php:
+'gemini' => [
+    'key' => env('GEMINI_API_KEY'),
+    'model' => env('GEMINI_MODEL', 'gemini-2.5-flash'),
+],

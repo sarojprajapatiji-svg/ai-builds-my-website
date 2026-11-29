@@ -1,0 +1,5 @@
+// Merge this array entry into the existing return array in config/services.php:
+'python_ai' => [
+    'url' => env('PYTHON_AI_URL', 'http://127.0.0.1:8001'),
+    'key' => env('PYTHON_AI_SERVICE_KEY'),
+],
